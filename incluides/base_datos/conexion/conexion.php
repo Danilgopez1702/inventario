@@ -1,9 +1,9 @@
 <?php
 date_default_timezone_set('America/Mexico_City');
-    $host = 's1375.use1.mysecurecloudhost.com';
-    $user = 'inventar_managament';
-    $clave = 'h!N$jLKxSkk6m@Xf';
-    $bd = 'inventar_manager';
+    $host = 'localhost';
+    $user = 'root';
+    $clave = '';
+    $bd = 'manager';
 
     $conexion = mysqli_connect($host,$user,$clave,$bd);
     if (mysqli_connect_errno()){
